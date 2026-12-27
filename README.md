@@ -2,7 +2,7 @@
 
 Estudante de programação, com foco em Python e desenvolvimento web.
 
-Meu projeto principal é o [Normatiza](https://normatizabrasil.com/), um editor online que formata trabalhos acadêmicos em ABNT, APA, Chicago, MLA, Vancouver e IEEE e exporta em DOCX e PDF. O código é privado, mas o site está no ar.
+Meu projeto principal é o [Normatiza](https://normatizabrasil.com/inicio), um editor online que formata trabalhos acadêmicos em ABNT, APA, Chicago, MLA, Vancouver e IEEE e exporta em DOCX e PDF. O código é privado, mas o site está no ar.
 
 ---
 
