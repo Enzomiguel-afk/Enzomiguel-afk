@@ -13,7 +13,6 @@ Meu projeto principal é o [Normatiza](https://normatizabrasil.com/), um editor 
 ![PostgreSQL](badges/postgresql.svg)
 ![JavaScript](badges/javascript.svg)
 ![HTML5](badges/html5.svg)
-![GitHub Actions](badges/github-actions.svg)
 ![Git](badges/git.svg)
 
 ---
@@ -21,9 +20,7 @@ Meu projeto principal é o [Normatiza](https://normatizabrasil.com/), um editor 
 ## Áreas de foco
 
 - APIs e aplicações web com Python e FastAPI
-- Geração e formatação de documentos DOCX e PDF
 - Automação de tarefas repetitivas
-- Testes e integração contínua com GitHub Actions
 
 ---
 
@@ -45,8 +42,6 @@ My main project is [Normatiza](https://normatizabrasil.com/), an online editor t
 **Focus areas**
 
 - APIs and web applications with Python and FastAPI
-- DOCX and PDF document generation and formatting
 - Automation of repetitive tasks
-- Testing and continuous integration with GitHub Actions
 
 </details>
