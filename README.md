@@ -26,7 +26,7 @@ Meu projeto principal é o [Normatiza](https://normatizabrasil.com/), um editor 
 
 ## Links
 
-[![Normatiza](badges/normatiza.svg)](https://normatizabrasil.com/)
+[![Normatiza](badges/normatiza.svg)](https://normatizabrasil.com/inicio)
 
 ---
 
