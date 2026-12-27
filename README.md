@@ -10,12 +10,7 @@ Editor online que formata trabalhos acadêmicos em ABNT, APA, Chicago, MLA, Vanc
 
 ### Tecnologias
 
-![Python](https://img.shields.io/badge/Python-20232a?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-20232a?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-20232a?style=flat-square&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-20232a?style=flat-square&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-20232a?style=flat-square&logo=html5&logoColor=white)
-![Git](https://img.shields.io/badge/Git-20232a?style=flat-square&logo=git&logoColor=white)
+`Python` `FastAPI` `PostgreSQL` `JavaScript` `HTML` `Git`
 
 <details>
 <summary><b>English version</b></summary>
