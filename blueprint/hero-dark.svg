@@ -52,7 +52,7 @@
   <line x1="423.5" y1="226.5" x2="423.5" y2="291.5" stroke="#5EA8F0" stroke-opacity="0.6" stroke-width="0.9"/>
   <line x1="630.5" y1="226.5" x2="630.5" y2="291.5" stroke="#5EA8F0" stroke-opacity="0.6" stroke-width="0.9"/>
   <text x="26" y="246" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.8" fill="#72A2D4">AUTHOR / HANDLE</text>
-  <text x="26" y="268" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="14" font-weight="700" fill="#ECF5FF">Enzo</text>
+  <text x="26" y="268" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="14" font-weight="700" fill="#ECF5FF">Enzo Tavares</text>
   <text x="234" y="246" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.8" fill="#72A2D4">PROJETO PRINCIPAL</text>
   <text x="234" y="268" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="14" font-weight="700" fill="#38BDF8">Normatiza</text>
   <text x="441" y="246" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.8" fill="#72A2D4">FOCO</text>
